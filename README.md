@@ -1,6 +1,6 @@
 # agent-remote
 
-[中文](docs/README_ZH.md)
+[中文](docs/README_ZH.md) · [Pi package gallery](https://pi.dev/packages/pi-agent-remote) · [npm](https://www.npmjs.com/package/pi-agent-remote)
 
 agent-remote lets local agents such as Pi, Codex, and Claude operate remote homelab
 machines or VPS instances. It does not rely on forward-connection services such as
@@ -26,7 +26,7 @@ available.
 
 ## Install the Pi extension
 
-Install the Pi package:
+Recommended: install the published package from the [Pi package gallery](https://pi.dev/packages/pi-agent-remote):
 
 ```sh
 pi install npm:pi-agent-remote

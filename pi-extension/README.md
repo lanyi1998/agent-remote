@@ -1,10 +1,14 @@
 # Pi extension
 
+[![npm](https://img.shields.io/npm/v/pi-agent-remote)](https://www.npmjs.com/package/pi-agent-remote) [![Pi package gallery](https://img.shields.io/badge/pi.dev-pi--agent--remote-blue)](https://pi.dev/packages/pi-agent-remote)
+
 This extension overrides Pi's `read`, `bash`, `edit`, and `write` tools, routes
 interactive `!` Bash commands, and routes `@` file completion and file loading
 to the active execution target. It supports both connection directions.
 
 ## Install from the Pi package gallery
+
+Recommended: install the published package from the [Pi package gallery](https://pi.dev/packages/pi-agent-remote) or [npm](https://www.npmjs.com/package/pi-agent-remote):
 
 ```sh
 pi install npm:pi-agent-remote

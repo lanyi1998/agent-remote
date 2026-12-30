@@ -1,6 +1,6 @@
 {
   "name": "pi-agent-remote",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run Pi's file and shell tools on remote machines through agent-remote",
   "license": "MIT",
   "author": "lanyi1998",

@@ -17,7 +17,7 @@ Pi 扩展会接管 `read`、`bash`、`edit`、`write`、文件补全和交互式
 
 ## 安装 Pi 扩展
 
-从 Pi 包目录安装：
+推荐从 [Pi 扩展画廊](https://pi.dev/packages/pi-agent-remote) 安装已发布的包：
 
 ```sh
 pi install npm:pi-agent-remote
