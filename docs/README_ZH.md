@@ -17,7 +17,17 @@ Pi 扩展会接管 `read`、`bash`、`edit`、`write`、文件补全和交互式
 
 ## 安装 Pi 扩展
 
-将扩展复制到 Pi 的自动加载目录：
+从 Pi 包目录安装：
+
+```sh
+pi install npm:pi-agent-remote
+```
+
+在目标机器上使用的 `aremote` Gateway 或 Worker 可执行文件，请从
+[GitHub Releases](https://github.com/lanyi1998/agent-remote/releases) 下载。
+npm 包只包含 Pi 扩展，不包含 Go 可执行文件。
+
+本地开发时，也可以将扩展复制到 Pi 的自动加载目录：
 
 ```sh
 mkdir -p ~/.pi/agent/extensions/agent-remote

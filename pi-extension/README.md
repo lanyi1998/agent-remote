@@ -4,6 +4,18 @@ This extension overrides Pi's `read`, `bash`, `edit`, and `write` tools, routes
 interactive `!` Bash commands, and routes `@` file completion and file loading
 to the active execution target. It supports both connection directions.
 
+## Install from the Pi package gallery
+
+```sh
+pi install npm:pi-agent-remote
+```
+
+The extension is the Pi client. Install the matching `aremote` Gateway or Worker
+binary on the machine you want to access from the
+[agent-remote releases](https://github.com/lanyi1998/agent-remote/releases),
+then follow one of the connection examples below. The npm package does not include
+the Go binaries.
+
 ## Load it
 
 ```sh

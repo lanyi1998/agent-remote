@@ -26,7 +26,16 @@ available.
 
 ## Install the Pi extension
 
-Copy the extension into Pi's auto-load directory:
+Install the Pi package:
+
+```sh
+pi install npm:pi-agent-remote
+```
+
+Download the `aremote` Gateway or Worker binary for the target machine from
+[GitHub Releases](https://github.com/lanyi1998/agent-remote/releases).
+
+For local development, copy the extension into Pi's auto-load directory:
 
 ```sh
 mkdir -p ~/.pi/agent/extensions/agent-remote
